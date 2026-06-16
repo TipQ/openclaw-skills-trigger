@@ -1,0 +1,79 @@
+{
+  "name": "@openclaw/skills-trigger-plugin",
+  "version": "2.0.0",
+  "description": "Skills精准触发系统 - OpenClaw智能技能推荐与多模态交互插件",
+  "main": "src/index.cjs",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0",
+    "openclaw": ">=2026.4.0"
+  },
+  "openclaw": {
+    "type": "plugin",
+    "name": "skills-trigger",
+    "displayName": "Skills精准触发系统",
+    "description": "智能路径感知技能推荐、多模态交互、自主学习引擎",
+    "version": "2.0.0",
+    "author": "OpenClaw Team",
+    "capabilities": [
+      "skill-recommendation",
+      "multimodal-interaction",
+      "autonomous-learning",
+      "image-analysis",
+      "voice-nlp",
+      "path-matching"
+    ],
+    "configSchema": {
+      "enableRecommendation": {
+        "type": "boolean",
+        "default": true,
+        "description": "启用智能技能推荐"
+      },
+      "enableMultimodal": {
+        "type": "boolean",
+        "default": true,
+        "description": "启用多模态交互（图像/语音）"
+      },
+      "enableLearning": {
+        "type": "boolean",
+        "default": true,
+        "description": "启用自主学习引擎"
+      },
+      "minConfidence": {
+        "type": "number",
+        "default": 0.25,
+        "min": 0,
+        "max": 1,
+        "description": "最低推荐置信度阈值"
+      },
+      "maxRecommendations": {
+        "type": "number",
+        "default": 5,
+        "min": 1,
+        "max": 10,
+        "description": "最大推荐数量"
+      }
+    }
+  },
+  "dependencies": {
+    "sharp": ">=0.32.0"
+  },
+  "optionalDependencies": {
+    "micromatch": "^4.0.0"
+  },
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "skills",
+    "recommendation",
+    "multimodal",
+    "ai",
+    "learning"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TipQ/openclaw-skills-trigger"
+  },
+  "homepage": "https://github.com/TipQ/openclaw-skills-trigger#readme",
+  "license": "MIT"
+}

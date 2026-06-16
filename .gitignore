@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+test-integration.js
+src/ai/data/
+data/skill-usage/

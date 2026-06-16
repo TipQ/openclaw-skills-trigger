@@ -1,0 +1,1045 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-04-21",
+  "total_skills": 25,
+  "skills": [
+    {
+      "skill_id": "config-helper",
+      "name": "config-helper",
+      "display_name": "配置文件助手",
+      "description": "配置文件助手，在操作配置文件时自动激活",
+      "category": "configuration",
+      "tags": [
+        "json",
+        "yaml",
+        "toml",
+        "ini",
+        "env",
+        "config",
+        "configuration"
+      ],
+      "file_patterns": [
+        "*.json",
+        "*.yaml",
+        "*.yml",
+        "*.toml",
+        "*.ini",
+        "*.cfg",
+        "*.conf",
+        "*.env",
+        ".env*",
+        "*.properties",
+        "*.xml",
+        "*.config"
+      ],
+      "file_types": [
+        ".json",
+        ".yaml",
+        ".yml",
+        ".toml",
+        ".ini",
+        ".cfg",
+        ".conf",
+        ".env",
+        ".properties",
+        ".xml",
+        ".config",
+        ".ps1",
+        ".psm1",
+        ".bat",
+        ".cmd",
+        ".sh"
+      ],
+      "estimated_frequency": "high",
+      "priority": 9,
+      "activation_conditions": {
+        "file_types": [
+          ".json",
+          ".yaml",
+          ".yml",
+          ".toml",
+          ".ini",
+          ".cfg",
+          ".conf",
+          ".env",
+          ".properties",
+          ".xml",
+          ".config"
+        ],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "python-helper",
+        "web-helper"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "python-helper",
+      "name": "python-helper",
+      "display_name": "Python开发助手",
+      "description": "Python开发助手，在操作Python文件时自动激活",
+      "category": "development",
+      "tags": [
+        "python",
+        "programming",
+        "development",
+        "code"
+      ],
+      "file_patterns": [
+        "*.py",
+        "*.pyc",
+        "*.pyo",
+        "*.pyd"
+      ],
+      "file_types": [
+        ".py",
+        ".pyc",
+        ".pyo",
+        ".pyd",
+        ".ps1",
+        ".psm1",
+        ".psd1",
+        ".bat",
+        ".cmd",
+        ".sh",
+        ".bash",
+        ".zsh"
+      ],
+      "estimated_frequency": "high",
+      "priority": 8,
+      "activation_conditions": {
+        "file_types": [
+          ".py",
+          ".pyc",
+          ".pyo",
+          ".pyd"
+        ],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "web-helper",
+        "cli-anything"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "web-helper",
+      "name": "web-helper",
+      "display_name": "Web开发助手",
+      "description": "Web开发助手，在操作Web相关文件时自动激活",
+      "category": "development",
+      "tags": [
+        "web",
+        "frontend",
+        "backend",
+        "html",
+        "css",
+        "javascript",
+        "programming"
+      ],
+      "file_patterns": [
+        "*.html",
+        "*.htm",
+        "*.css",
+        "*.js",
+        "*.jsx",
+        "*.ts",
+        "*.tsx",
+        "*.vue",
+        "*.svelte",
+        "*.php",
+        "*.asp",
+        "*.aspx"
+      ],
+      "file_types": [
+        ".html",
+        ".htm",
+        ".css",
+        ".js",
+        ".jsx",
+        ".ts",
+        ".tsx",
+        ".vue",
+        ".svelte",
+        ".php",
+        ".asp",
+        ".aspx"
+      ],
+      "estimated_frequency": "high",
+      "priority": 8,
+      "activation_conditions": {
+        "file_types": [
+          ".html",
+          ".htm",
+          ".css",
+          ".js",
+          ".jsx",
+          ".ts",
+          ".tsx",
+          ".vue",
+          ".svelte",
+          ".php",
+          ".asp",
+          ".aspx"
+        ],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "frontend-design-pro",
+        "python-helper"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "personal-assistant",
+      "name": "personal-assistant",
+      "display_name": "个人助手",
+      "description": "具有用户偏好、日程、任务和上下文的持久记忆",
+      "category": "personal",
+      "tags": [
+        "assistant",
+        "personal",
+        "memory",
+        "schedule",
+        "tasks"
+      ],
+      "file_patterns": ["*.md", "*.txt", "*.log"],
+      "file_types": [".md", ".txt", ".log"],
+      "estimated_frequency": "high",
+      "priority": 7,
+      "activation_conditions": {
+        "file_types": [".md", ".txt", ".log"],
+        "directory_patterns": [],
+        "time_patterns": [
+          "morning",
+          "afternoon",
+          "evening"
+        ],
+        "user_roles": []
+      },
+      "related_skills": [
+        "memory-manager",
+        "elite-longterm-memory"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "agent-browser-clawdbot",
+      "name": "agent-browser-clawdbot",
+      "display_name": "浏览器自动化",
+      "description": "使用无障碍树快照进行确定性元素选择的快速浏览器自动化",
+      "category": "automation",
+      "tags": [
+        "browser",
+        "automation",
+        "web",
+        "scraping",
+        "testing"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "medium",
+      "priority": 7,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "automation-workflows",
+        "desktop-control"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "memory-manager",
+      "name": "memory-manager",
+      "display_name": "记忆管理器",
+      "description": "记忆系统管理",
+      "category": "memory",
+      "tags": [
+        "memory",
+        "management",
+        "storage",
+        "retrieval"
+      ],
+      "file_patterns": ["*.md", "*.txt"],
+      "file_types": [".md", ".txt"],
+      "estimated_frequency": "medium",
+      "priority": 6,
+      "activation_conditions": {
+        "file_types": [".md", ".txt"],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "elite-longterm-memory",
+        "self-improving"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "elite-longterm-memory",
+      "name": "elite-longterm-memory",
+      "display_name": "精英长期记忆",
+      "description": "精英长期记忆系统",
+      "category": "memory",
+      "tags": [
+        "memory",
+        "longterm",
+        "storage",
+        "knowledge"
+      ],
+      "file_patterns": ["*.md", "*.txt"],
+      "file_types": [".md", ".txt"],
+      "estimated_frequency": "medium",
+      "priority": 6,
+      "activation_conditions": {
+        "file_types": [".md", ".txt"],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "memory-manager",
+        "self-improving"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "self-improving",
+      "name": "self-improving",
+      "display_name": "自我改进",
+      "description": "从纠正和自我反思中学习，维护分层记忆存储",
+      "category": "memory",
+      "tags": [
+        "learning",
+        "self-improvement",
+        "memory",
+        "adaptation"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "medium",
+      "priority": 6,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "self-improving-agent",
+        "memory-manager"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "automation-workflows",
+      "name": "automation-workflows",
+      "display_name": "自动化工作流",
+      "description": "自动化工作流创建和管理",
+      "category": "automation",
+      "tags": [
+        "automation",
+        "workflow",
+        "process",
+        "efficiency"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "medium",
+      "priority": 6,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "agent-browser-clawdbot",
+        "desktop-control"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "cli-anything",
+      "name": "cli-anything",
+      "display_name": "CLI工具构建",
+      "description": "为GUI应用或源码仓库创建CLI工具",
+      "category": "development",
+      "tags": [
+        "cli",
+        "command-line",
+        "tools",
+        "automation"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "medium",
+      "priority": 5,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "python-helper",
+        "web-helper"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "frontend-design-pro",
+      "name": "frontend-design-pro",
+      "display_name": "前端设计专业工具",
+      "description": "前端设计专业工具",
+      "category": "development",
+      "tags": [
+        "frontend",
+        "design",
+        "ui",
+        "ux",
+        "web"
+      ],
+      "file_patterns": [
+        "*.html",
+        "*.css",
+        "*.js",
+        "*.ts",
+        ".vue",
+        ".react"
+      ],
+      "file_types": [
+        ".html",
+        ".css",
+        ".js",
+        ".ts",
+        ".vue",
+        ".react"
+      ],
+      "estimated_frequency": "medium",
+      "priority": 5,
+      "activation_conditions": {
+        "file_types": [
+          ".html",
+          ".css",
+          ".js",
+          ".ts",
+          ".vue",
+          ".react"
+        ],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "web-helper"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "humanizer",
+      "name": "humanizer",
+      "display_name": "人性化工具",
+      "description": "人性化工具，可能是字符串、日期、数字的友好显示",
+      "category": "document",
+      "tags": [
+        "text",
+        "formatting",
+        "human-readable",
+        "localization"
+      ],
+      "file_patterns": ["*.md", "*.txt"],
+      "file_types": [".md", ".txt"],
+      "estimated_frequency": "medium",
+      "priority": 5,
+      "activation_conditions": {
+        "file_types": [".md", ".txt"],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "humanizer-zh",
+        "pptx"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "humanizer-zh",
+      "name": "humanizer-zh",
+      "display_name": "中文人性化库",
+      "description": "使字符串、日期、数字和数量在中文中更易读",
+      "category": "document",
+      "tags": [
+        "chinese",
+        "localization",
+        "text",
+        "formatting"
+      ],
+      "file_patterns": ["*.md", "*.txt"],
+      "file_types": [".md", ".txt"],
+      "estimated_frequency": "medium",
+      "priority": 5,
+      "activation_conditions": {
+        "file_types": [".md", ".txt"],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "humanizer",
+        "pptx"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "pptx",
+      "name": "pptx",
+      "display_name": "PPTX处理",
+      "description": "PPTX演示文稿处理技能，用于读取、编辑和创建PowerPoint演示文稿",
+      "category": "document",
+      "tags": [
+        "presentation",
+        "powerpoint",
+        "office",
+        "slides"
+      ],
+      "file_patterns": [
+        "*.pptx",
+        "*.ppt",
+        "*.md"
+      ],
+      "file_types": [
+        ".pptx",
+        ".ppt",
+        ".md"
+      ],
+      "estimated_frequency": "medium",
+      "priority": 5,
+      "activation_conditions": {
+        "file_types": [
+          ".pptx",
+          ".ppt"
+        ],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "humanizer",
+        "humanizer-zh"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "self-improving-agent",
+      "name": "self-improving-agent",
+      "display_name": "自我改进代理",
+      "description": "将学习和错误记录到Markdown文件中以持续改进",
+      "category": "memory",
+      "tags": [
+        "learning",
+        "improvement",
+        "logging",
+        "adaptation"
+      ],
+      "file_patterns": ["*.md", "*.txt"],
+      "file_types": [".md", ".txt"],
+      "estimated_frequency": "medium",
+      "priority": 5,
+      "activation_conditions": {
+        "file_types": [".md", ".txt"],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "self-improving"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "desktop-control",
+      "name": "desktop-control",
+      "display_name": "桌面控制",
+      "description": "桌面控制，系统操作",
+      "category": "automation",
+      "tags": [
+        "desktop",
+        "control",
+        "system",
+        "automation"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "medium",
+      "priority": 5,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "automation-workflows",
+        "agent-browser-clawdbot"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "find-skills-skill",
+      "name": "find-skills-skill",
+      "display_name": "技能搜索",
+      "description": "从各种来源搜索OpenClaw技能",
+      "category": "skill-management",
+      "tags": [
+        "search",
+        "skills",
+        "discovery",
+        "management"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "medium",
+      "priority": 4,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "skill-vetter",
+        "enhanced-skill-template"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "superpowers-skill",
+      "name": "superpowers-skill",
+      "display_name": "超能力技能",
+      "description": "超能力技能，可能提供增强功能",
+      "category": "system",
+      "tags": [
+        "enhancement",
+        "powers",
+        "system",
+        "tools"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "medium",
+      "priority": 4,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "evolver"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "build-your-own-x",
+      "name": "build-your-own-x",
+      "display_name": "自定义工具构建",
+      "description": "自定义工具/技能构建",
+      "category": "development",
+      "tags": [
+        "custom",
+        "tools",
+        "build",
+        "creation"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "low",
+      "priority": 3,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "cli-anything",
+        "enhanced-skill-template"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "enhanced-skill-template",
+      "name": "enhanced-skill-template",
+      "display_name": "增强技能模板",
+      "description": "增强版技能模板，支持paths字段精准触发和条件评估",
+      "category": "configuration",
+      "tags": [
+        "template",
+        "skills",
+        "creation",
+        "configuration"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "low",
+      "priority": 3,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "config-helper",
+        "find-skills-skill"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "evolver",
+      "name": "evolver",
+      "display_name": "进化器",
+      "description": "进化器，可能涉及自我改进或优化",
+      "category": "system",
+      "tags": [
+        "evolution",
+        "optimization",
+        "improvement",
+        "system"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "low",
+      "priority": 3,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "superpowers-skill",
+        "self-improving"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "ship-learn-next",
+      "name": "ship-learn-next",
+      "display_name": "学习转化",
+      "description": "将被动学习内容转化为可操作的Ship-Learn-Next周期",
+      "category": "learning",
+      "tags": [
+        "learning",
+        "transformation",
+        "action",
+        "planning"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "low",
+      "priority": 3,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "self-improving",
+        "self-improving-agent"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "skill-vetter",
+      "name": "skill-vetter",
+      "display_name": "技能审查员",
+      "description": "技能审查员，技能验证和审查",
+      "category": "skill-management",
+      "tags": [
+        "vetting",
+        "validation",
+        "review",
+        "quality"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "low",
+      "priority": 2,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [
+        "find-skills-skill"
+      ],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "sports-odds",
+      "name": "sports-odds",
+      "display_name": "体育赔率",
+      "description": "体育赔率相关功能",
+      "category": "specialized",
+      "tags": [
+        "sports",
+        "odds",
+        "betting",
+        "analysis"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "low",
+      "priority": 2,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [],
+      "version": "1.0"
+    },
+    {
+      "skill_id": "test-skill",
+      "name": "test-skill",
+      "display_name": "测试技能",
+      "description": "用于验证OpenClaw技能加载机制",
+      "category": "testing",
+      "tags": [
+        "test",
+        "validation",
+        "verification"
+      ],
+      "file_patterns": [],
+      "file_types": [],
+      "estimated_frequency": "low",
+      "priority": 1,
+      "activation_conditions": {
+        "file_types": [],
+        "directory_patterns": [],
+        "time_patterns": [],
+        "user_roles": []
+      },
+      "related_skills": [],
+      "version": "1.0"
+    }
+  ],
+  "categories": {
+    "development": [
+      "cli-anything",
+      "build-your-own-x",
+      "frontend-design-pro",
+      "python-helper",
+      "web-helper"
+    ],
+    "configuration": [
+      "config-helper",
+      "enhanced-skill-template"
+    ],
+    "automation": [
+      "agent-browser-clawdbot",
+      "automation-workflows",
+      "desktop-control"
+    ],
+    "memory": [
+      "elite-longterm-memory",
+      "memory-manager",
+      "self-improving",
+      "self-improving-agent"
+    ],
+    "document": [
+      "humanizer",
+      "humanizer-zh",
+      "pptx"
+    ],
+    "skill-management": [
+      "find-skills-skill",
+      "skill-vetter"
+    ],
+    "personal": [
+      "personal-assistant"
+    ],
+    "system": [
+      "evolver",
+      "superpowers-skill"
+    ],
+    "learning": [
+      "ship-learn-next"
+    ],
+    "specialized": [
+      "sports-odds"
+    ],
+    "testing": [
+      "test-skill"
+    ]
+  },
+  "file_type_mappings": {
+    ".json": [
+      "config-helper"
+    ],
+    ".yaml": [
+      "config-helper"
+    ],
+    ".yml": [
+      "config-helper"
+    ],
+    ".toml": [
+      "config-helper"
+    ],
+    ".ini": [
+      "config-helper"
+    ],
+    ".cfg": [
+      "config-helper"
+    ],
+    ".conf": [
+      "config-helper"
+    ],
+    ".env": [
+      "config-helper"
+    ],
+    ".properties": [
+      "config-helper"
+    ],
+    ".xml": [
+      "config-helper"
+    ],
+    ".config": [
+      "config-helper"
+    ],
+    ".ps1": [
+      "config-helper",
+      "python-helper"
+    ],
+    ".psm1": [
+      "config-helper",
+      "python-helper"
+    ],
+    ".bat": [
+      "config-helper",
+      "python-helper"
+    ],
+    ".cmd": [
+      "config-helper",
+      "python-helper"
+    ],
+    ".sh": [
+      "config-helper",
+      "python-helper"
+    ],
+    ".py": [
+      "python-helper"
+    ],
+    ".pyc": [
+      "python-helper"
+    ],
+    ".pyo": [
+      "python-helper"
+    ],
+    ".pyd": [
+      "python-helper"
+    ],
+    ".psd1": [
+      "python-helper"
+    ],
+    ".bash": [
+      "python-helper"
+    ],
+    ".zsh": [
+      "python-helper"
+    ],
+    ".html": [
+      "web-helper",
+      "frontend-design-pro"
+    ],
+    ".htm": [
+      "web-helper"
+    ],
+    ".css": [
+      "web-helper",
+      "frontend-design-pro"
+    ],
+    ".js": [
+      "web-helper",
+      "frontend-design-pro"
+    ],
+    ".jsx": [
+      "web-helper"
+    ],
+    ".ts": [
+      "web-helper",
+      "frontend-design-pro"
+    ],
+    ".tsx": [
+      "web-helper"
+    ],
+    ".vue": [
+      "web-helper",
+      "frontend-design-pro"
+    ],
+    ".svelte": [
+      "web-helper"
+    ],
+    ".php": [
+      "web-helper"
+    ],
+    ".asp": [
+      "web-helper"
+    ],
+    ".aspx": [
+      "web-helper"
+    ],
+    ".react": [
+      "frontend-design-pro"
+    ],
+    ".pptx": [
+      "pptx"
+    ],
+    ".ppt": [
+      "pptx"
+    ],
+    ".md": [
+      "personal-assistant",
+      "memory-manager",
+      "elite-longterm-memory",
+      "self-improving-agent",
+      "humanizer-zh",
+      "humanizer",
+      "pptx"
+    ],
+    ".txt": [
+      "personal-assistant",
+      "memory-manager",
+      "elite-longterm-memory",
+      "self-improving-agent",
+      "humanizer-zh",
+      "humanizer"
+    ],
+    ".log": [
+      "personal-assistant"
+    ]
+  },
+  "frequency_distribution": {
+    "high": 4,
+    "medium": 15,
+    "low": 6
+  }
+}
